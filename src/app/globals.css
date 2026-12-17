@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #07080c;
+  --color-panel: #101218;
+  --color-line: rgba(255, 255, 255, 0.08);
+  --color-cream: #f4f1ea;
+  --color-muted: #a39e94;
+  --color-amber: #e7b15a;
+  --color-mint: #8fd0c4;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(28px, -22px, 0) scale(1.08);
+  }
+}
+
+.orb {
+  animation: drift 16s ease-in-out infinite;
+  will-change: transform;
+}
+
+.orb-slow {
+  animation-duration: 22s;
+  animation-direction: reverse;
+}
+
+@keyframes grid-drift {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 80px 80px;
+  }
+}
+
+.atmosphere-grid {
+  background-image:
+    linear-gradient(rgba(244, 241, 234, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(244, 241, 234, 0.045) 1px, transparent 1px);
+  background-size: 80px 80px;
+  mask-image: radial-gradient(ellipse at center, black 15%, transparent 78%);
+  animation: grid-drift 48s linear infinite;
+}
+
+html.has-custom-cursor,
+html.has-custom-cursor * {
+  cursor: none;
+}
+
+html.has-custom-cursor.cursor-over-field,
+html.has-custom-cursor.cursor-over-field * {
+  cursor: text;
+}
+
+html.has-custom-cursor .cursor-ring,
+html.has-custom-cursor .cursor-dot {
+  cursor: none;
+}
+
+.cursor-ring,
+.cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 200;
+  pointer-events: none;
+  border-radius: 999px;
+  opacity: 0;
+}
+
+.cursor-dot {
+  width: 6px;
+  height: 6px;
+  background: #e7b15a;
+}
+
+.cursor-ring {
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgba(231, 177, 90, 0.85);
+  transition: background-color 0.25s ease;
+}
+
+html.has-custom-cursor.cursor-over-field .cursor-ring,
+html.has-custom-cursor.cursor-over-field .cursor-dot {
+  opacity: 0 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .orb,
+  .atmosphere-grid {
+    animation: none;
+  }
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-cream);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: #e7b15a;
+  color: #1a1206;
+}
+
+:focus-visible {
+  outline: 2px solid #e7b15a;
+  outline-offset: 3px;
+}
+
+.grain {
+  background-image:
+    radial-gradient(ellipse 80% 50% at 10% -10%, rgba(231, 177, 90, 0.16), transparent 55%),
+    radial-gradient(ellipse 60% 40% at 100% 0%, rgba(143, 208, 196, 0.1), transparent 50%),
+    linear-gradient(to bottom, transparent, rgba(7, 8, 12, 0.4));
+}
