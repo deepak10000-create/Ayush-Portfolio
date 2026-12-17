@@ -88,7 +88,7 @@ const FinalNavbar = () => {
             <img
               src="/profile-photo.png"
               alt=""
-              className="h-full w-full object-cover object-[center_18%]"
+              className="h-full w-full object-cover object-center"
             />
           </span>
           <span className="font-display text-sm font-semibold tracking-[0.18em] text-cream">

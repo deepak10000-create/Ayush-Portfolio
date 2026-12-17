@@ -16,9 +16,9 @@ const poppins = Poppins({
   display: "swap",
 });
 
-const title = "Aayush Mishra — Senior React Native Developer";
+const title = "Aayush Mishra — Mobile & Mobile Full-Stack Developer";
 const description =
-  "Senior React Native and full-stack developer with 5+ years building iOS and Android apps, plus Python and Django APIs. Based in Raipur.";
+  "Mobile and mobile full-stack developer with 5+ years on iOS and Android. Python and Django are separate backend work. Projects include government property registration, career networking, a dating app, and a health app. Based in Raipur.";
 
 export const metadata: Metadata = {
   title,

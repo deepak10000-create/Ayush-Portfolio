@@ -28,7 +28,7 @@ const FinalAbout = () => {
         <Reveal>
           <p className="text-xs uppercase tracking-[0.22em] text-amber">About</p>
           <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-cream md:text-5xl">
-            Mobile apps with the API behind them.
+            Mobile first. Full-stack when the product needs it.
           </h2>
         </Reveal>
 
@@ -50,17 +50,18 @@ const FinalAbout = () => {
             className="space-y-5 text-base leading-relaxed text-muted"
           >
             <p>
-              Senior software developer with 5+ years building cross-platform React Native apps
-              for iOS and Android, supported by Python and Django REST APIs on AWS.
+              Senior software developer with 5+ years building cross-platform mobile apps for iOS
+              and Android. I also work as a mobile full-stack developer. Python and Django are a
+              separate line of work, used when a product needs its own backend.
             </p>
             <p>
-              The products cover government property registration, professional networking,
-              healthcare, and social platforms. The work runs from architecture and reusable UI
-              through to release.
+              The products include a government property registration project, a career networking
+              product in the style of LinkedIn, a dating app, and a health app. The work runs from
+              architecture and reusable UI through to release.
             </p>
             <p>
-              Recent delivery includes E-Sign and payment flows, real-time features, and
-              production services on Django, MySQL, and AWS EC2.
+              On the backend side, that separate work covers Django, MySQL, and AWS, including
+              payments, E-Sign callbacks, and production APIs.
             </p>
           </motion.div>
 
@@ -76,12 +77,12 @@ const FinalAbout = () => {
                 <img
                   src="/profile-photo.png"
                   alt=""
-                  className="h-full w-full object-cover object-[center_18%]"
+                  className="h-full w-full object-cover object-center"
                 />
               </div>
               <div>
                 <p className="font-display text-lg font-semibold text-cream">Aayush Mishra</p>
-                <p className="text-sm text-amber">Senior React Native Developer</p>
+                <p className="text-sm text-amber">Mobile & Mobile Full-Stack Developer</p>
               </div>
             </div>
 

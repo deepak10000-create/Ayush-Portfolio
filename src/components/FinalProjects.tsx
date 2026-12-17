@@ -21,7 +21,7 @@ const projects = [
     title: 'Insterra',
     role: 'Technical Lead & React Native Developer',
     description:
-      'Professional networking and talent portal with profiles, job listings and applications, activity feeds, and real-time notifications.',
+      'Career networking product, in the style of LinkedIn: profiles, job listings and applications, activity feeds, and real-time notifications.',
     technologies: ['React Native', 'Firebase', 'REST'],
     featured: true,
     logo: '/insterra-logo.png',
@@ -32,7 +32,7 @@ const projects = [
     title: 'Have You Met',
     role: 'React Native Developer',
     description:
-      'Dating and social app with swipe matching, real-time messaging, media sharing, and cross-platform animations.',
+      'Dating app with swipe matching, real-time messaging, media sharing, and cross-platform animations.',
     technologies: ['React Native', 'Redux Toolkit', 'REST'],
     featured: false,
     logo: '/hym-logo.png',
@@ -43,7 +43,7 @@ const projects = [
     title: 'Fourc Health',
     role: 'React Native & Full-Stack Developer',
     description:
-      'Patient healthcare app for appointments, electronic medical records, and authentication, with Python and Django services behind it.',
+      'Health app for appointments, medical records, and authentication. The Python and Django services were built separately from the mobile app.',
     technologies: ['React Native', 'Django', 'MySQL', 'AWS EC2'],
     featured: false,
     logo: '/fourc-logo.png',
@@ -74,7 +74,7 @@ const FinalProjects = () => {
             Five products, from GovTech to health.
           </h2>
           <p className="mt-4 text-muted">
-            Property registration, professional networking, healthcare, social, and an assessment portal.
+            Government property registration, career networking, a dating app, a health app, and a separate Django assessment portal.
           </p>
         </Reveal>
 

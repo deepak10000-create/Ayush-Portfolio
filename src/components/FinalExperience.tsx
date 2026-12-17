@@ -21,8 +21,8 @@ const roles = [
     company: 'Pragmatyc',
     place: 'Nagpur',
     points: [
-      'Led mobile features for Insterra: user feeds, tagging, advanced search, and the Job Opportunity module.',
-      'Built Have You Met, a social dating app with swipe matching, 60fps animations, real-time chat, and media handling.',
+      'Led mobile features for Insterra, a career networking product in the style of LinkedIn: user feeds, tagging, advanced search, and the Job Opportunity module.',
+      'Built Have You Met, a dating app with swipe matching, 60fps animations, real-time chat, and media handling.',
       'Improved responsiveness and stability through screen rendering work, REST API consumption, and bug fixing.',
     ],
   },

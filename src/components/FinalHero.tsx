@@ -35,7 +35,7 @@ const FinalHero = () => {
             className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs tracking-wide text-mint"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-mint" />
-            Senior React Native & Full-Stack Developer
+            Mobile & Mobile Full-Stack Developer
           </motion.p>
 
           <h1 className="font-display text-5xl font-semibold leading-[1.02] tracking-tight text-cream sm:text-6xl md:text-7xl">
@@ -58,9 +58,10 @@ const FinalHero = () => {
             transition={{ duration: 0.9, delay: 0.42, ease: easeOut }}
             className="mt-6 max-w-xl text-base leading-relaxed text-muted md:text-lg"
           >
-            I design and ship cross-platform React Native apps for iOS and Android, with Python
-            and Django APIs behind them. Recent work includes government property registration,
-            professional networking, healthcare, and social products.
+            I build mobile apps for iOS and Android, and I also deliver products as a mobile
+            full-stack developer. Python and Django are separate backend work. Recent projects
+            include government property registration, career networking in the style of LinkedIn,
+            a dating app, and a health app.
           </motion.p>
 
           <motion.div
